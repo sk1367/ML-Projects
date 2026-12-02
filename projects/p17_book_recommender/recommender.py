@@ -1,16 +1,3 @@
-"""Goodreads book recommender: does collaborative filtering beat simple baselines?
-
-Upgrades on the course version:
-- KNN collaborative filtering is compared, on identical CV folds, with a baseline
-  that only knows each user's and each book's average lean (BaselineOnly) and
-  with matrix factorisation (SVD). A recommender is only worth having if it
-  beats the baseline.
-- Top-N recommendations for a user, not just two single predictions.
-
-Data: data/goodreads_ratings.csv (see data/README.md).
-Run:  python -m projects.p17_book_recommender.recommender
-"""
-
 from __future__ import annotations
 
 import pandas as pd

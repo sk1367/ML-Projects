@@ -1,15 +1,3 @@
-"""Neural network regression for graduate admissions, tuned and compared with linear regression.
-
-Upgrades on the course version:
-- Hyperparameters are tuned with a small random search inside cross-validation
-  (via scikeras), with early stopping in every fit to keep runs short.
-- Plain linear regression is the benchmark. On a 500-row table with seven
-  mostly linear predictors it is hard to beat, and the README says so if it wins.
-
-Data: data/admissions_data.csv (see data/README.md).
-Run:  python -m projects.p20_admissions_nn.admissions
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

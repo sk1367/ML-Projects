@@ -10,6 +10,12 @@ Learns each batter's called strike zone with an RBF support vector machine on re
 | **Data** | MLB Statcast via pybaseball (synthetic pitches only with --synthetic) |
 | **Changes from the course version** | Real data; called pitches only; zone area comparison; synthetic data can no longer be used silently. |
 
+## Notes
+
+- The question: do umpires call a bigger zone for some batters than others?
+- C and gamma are tuned by cross-validation on training pitches only.
+- Real data needs `pip install pybaseball`.
+
 ## Run it
 
 From the top folder of the repo:

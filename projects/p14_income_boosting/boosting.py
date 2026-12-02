@@ -1,15 +1,3 @@
-"""AdaBoost vs gradient boosting vs histogram gradient boosting on UCI Adult.
-
-Upgrades on the course version:
-- Adds HistGradientBoostingClassifier, scikit-learn's fast boosting model. It bins
-  features once, handles categories natively and stops early on its own
-  validation split, so it is usually both more accurate and much quicker.
-- Every model is timed, so the speed claim is measured, not asserted.
-- AdaBoost is still tuned with a grid search, as in the course.
-
-Run: python -m projects.p14_income_boosting.boosting
-"""
-
 from __future__ import annotations
 
 import time

@@ -1,25 +1,3 @@
-"""K-means on 8x8 handwritten digits, then reading digits drawn in the browser pad.
-
-Upgrades on the course version:
-- Clusters are fitted and labelled on training images, then scored on held-out
-  images. The course scored the same images it clustered, which flatters it.
-- Reports adjusted Rand index alongside accuracy, so the result does not depend
-  on how clusters were mapped to digits. ARI penalises extra clusters, so it is
-  only a fair comparison at k=10.
-- Tries more clusters than digits. Several clusters per digit can capture
-  different writing styles (a 7 with and without a bar), and accuracy improves.
-
-The drawing pad lives in web/: open web/index.html, draw four digits, copy the
-array, and paste it into HAND_DRAWN below.
-
-Bug fixed in the pad: it averaged RGB values, so blue ink topped out near 7.6
-while scikit-learn's digits run from 0 to 16. The samples below were drawn with
-the old pad, so they are rescaled by OLD_PAD_SCALE. Redraw with the fixed pad
-and set OLD_PAD_SCALE to 1.
-
-Run: python -m projects.p15_handwriting_kmeans.kmeans_digits
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

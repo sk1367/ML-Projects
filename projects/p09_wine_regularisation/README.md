@@ -10,6 +10,11 @@ Regularised logistic regression for good vs not-good wine. L1 and L2 are tuned o
 | **Data** | wine_quality.csv |
 | **Changes from the course version** | Moved off the deprecated penalty argument (scikit-learn 1.8); every model is a pipeline; L1 path chart. |
 
+## Notes
+
+- The data file needs a binary `quality` column.
+- Strength is set with `C` and the L1/L2 mix with `l1_ratio`.
+
 ## Run it
 
 From the top folder of the repo:

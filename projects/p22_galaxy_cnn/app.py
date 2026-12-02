@@ -1,8 +1,3 @@
-"""Tiny Flask gallery of the CNN's conv-layer activations. Run train.py first.
-
-Run: python -m projects.p22_galaxy_cnn.app   then open http://127.0.0.1:5000
-"""
-
 from __future__ import annotations
 
 from pathlib import Path

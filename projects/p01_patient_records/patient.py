@@ -1,12 +1,3 @@
-"""Patient records with validation and an insurance cost estimate.
-
-The cost formula is Codecademy's illustrative linear formula, not a real pricing
-model. The coefficients live in one dictionary so the single-patient method and
-the vectorised table version can never disagree.
-
-Run: python -m projects.p01_patient_records.patient
-"""
-
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass

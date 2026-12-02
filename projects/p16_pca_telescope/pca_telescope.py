@@ -1,17 +1,3 @@
-"""PCA on MAGIC gamma telescope data: how many components does a classifier need?
-
-Upgrades on the course version:
-- One script instead of two. The course wrote intermediate CSVs to pass data
-  between scripts; here it stays in memory.
-- The eigen-decomposition is done by hand once (to show what PCA is) and checked
-  against scikit-learn's PCA.
-- Instead of one comparison at 2 components, a cross-validated curve shows
-  classifier accuracy for every number of components, next to all 10 raw features.
-
-Data: data/telescope_data.csv (see data/README.md).
-Run:  python -m projects.p16_pca_telescope.pca_telescope
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

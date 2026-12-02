@@ -10,6 +10,12 @@ A CNN that classifies Galaxy Zoo images into four types. Early stopping uses a s
 | **Data** | galaxydata.npz (downloaded and cached automatically) |
 | **Changes from the course version** | Train, validation and test splits; tf.data pipeline replaces deprecated ImageDataGenerator; augmentation layers; confusion matrix. |
 
+## Notes
+
+- The course stopped early on the test set, which quietly tunes to it.
+- The flip augmentation layers are inside the model and switch off at inference.
+- Run `train.py` before `app.py`, then open http://127.0.0.1:5000 for the gallery.
+
 ## Run it
 
 From the top folder of the repo:

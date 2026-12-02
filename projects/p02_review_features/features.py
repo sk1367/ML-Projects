@@ -1,14 +1,3 @@
-"""Turn raw clothing reviews into a numeric feature matrix.
-
-The original script scaled the whole dataset in one go. Here the cleaning steps
-(pure pandas, no fitted state) are separated from the steps that learn from data
-(scaling, one-hot categories). The learned steps sit in a ColumnTransformer, so
-they can be fitted on training rows only and reused unchanged on new reviews.
-
-Data: data/reviews.csv (see data/README.md).
-Run:  python -m projects.p02_review_features.features
-"""
-
 from __future__ import annotations
 
 import pandas as pd

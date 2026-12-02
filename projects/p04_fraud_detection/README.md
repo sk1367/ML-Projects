@@ -10,6 +10,12 @@ Detects fraud in simulated mobile-money transactions (PaySim). Logistic regressi
 | **Data** | transactions_modified.csv |
 | **Changes from the course version** | Train, validation and test splits; cost-based threshold instead of 0.5; new 'account drained' feature; new transactions go through the same feature code. |
 
+## Notes
+
+- The data is a sample of PaySim, so this is transaction fraud rather than card fraud.
+- Scaling lives inside the pipeline, so new transactions are only ever transformed.
+- A false alarm costs one manual review. The test split is used once, at the end.
+
 ## Run it
 
 From the top folder of the repo:

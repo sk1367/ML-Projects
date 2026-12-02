@@ -10,6 +10,10 @@ Forward, backward and recursive feature elimination on the obesity survey. The l
 | **Data** | obesity.csv |
 | **Changes from the course version** | scikit-learn's SequentialFeatureSelector inside a pipeline replaces mlxtend, so scaling happens inside each fold; lifestyle-only question. |
 
+## Notes
+
+- BMI is computed from height and weight, which is why the second run drops both.
+
 ## Run it
 
 From the top folder of the repo:

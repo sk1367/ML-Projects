@@ -1,19 +1,3 @@
-"""Fraud detection on simulated mobile-money transactions, with a cost-based threshold.
-
-The course dataset is a sample of PaySim, a simulation of mobile-money transfers,
-so this is transaction fraud rather than card fraud.
-
-Upgrades on the course version:
-- Scaling lives inside a Pipeline, so new transactions are only ever transformed.
-- Logistic regression is compared with a gradient-boosted model and a dummy baseline.
-- The alert threshold is not fixed at 0.5. It is chosen on a validation split to
-  minimise expected cost: a missed fraud loses its amount, a false alarm costs a
-  manual review. The test split is touched once, at the end.
-
-Data: data/transactions_modified.csv (see data/README.md).
-Run:  python -m projects.p04_fraud_detection.fraud
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

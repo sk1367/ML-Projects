@@ -1,19 +1,3 @@
-"""Galaxy morphology CNN (Galaxy Zoo images, 4 classes), with an honest test set.
-
-Upgrades on the course version:
-- Three splits: train, validation (for early stopping) and test (scored once).
-  The course stopped early on the test set, which quietly tunes to it.
-- tf.data pipeline with caching and prefetching instead of the deprecated
-  ImageDataGenerator; flips are random augmentation layers inside the model,
-  so they run on the GPU if there is one and switch off at inference.
-- Reports per-class recall and a confusion matrix, since accuracy alone hides
-  which galaxy types get confused.
-- Saves conv-layer activation maps for the gallery app (app.py).
-
-Data: downloaded and cached on first run (see data/README.md).
-Run:  python -m projects.p22_galaxy_cnn.train
-"""
-
 from __future__ import annotations
 
 from pathlib import Path

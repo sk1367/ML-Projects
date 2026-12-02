@@ -1,17 +1,3 @@
-"""Regularised logistic regression for wine quality (good vs not good).
-
-Upgrades on the course version:
-- Every model is a Pipeline, so scaling is learned inside each CV fold.
-- Uses current scikit-learn parameters: `penalty` was deprecated in 1.8, so
-  strength is set with C and the L1/L2 mix with l1_ratio.
-- L1 and L2 are tuned with the same folds and compared with a dummy baseline.
-- The chart shows the L1 coefficient path: which features drop out first as the
-  penalty grows.
-
-Data: data/wine_quality.csv with a binary `quality` column (see data/README.md).
-Run:  python -m projects.p09_wine_regularisation.wine
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

@@ -1,15 +1,3 @@
-"""Can a pruned decision tree tell a European or Oceanian flag from the rest?
-
-Upgrades on the course version:
-- Depth, pruning strength and split criterion are tuned by stratified 5-fold CV
-  on the training set, not by repeatedly checking the test set.
-- The target is imbalanced, so balanced accuracy is the score and a dummy
-  classifier sets the bar to beat.
-- One-hot encoding of the main colour is part of the model pipeline.
-
-Run: python -m projects.p06_flag_tree.flags
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

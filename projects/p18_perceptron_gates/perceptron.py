@@ -1,12 +1,3 @@
-"""Perceptrons on logic gates, and why XOR needs a hidden layer.
-
-Upgrade on the course version: alongside the single perceptron, a tiny
-multi-layer perceptron (one hidden layer of 4 units) is trained on the same
-gates. It solves XOR, which no straight line can separate.
-
-Run: python -m projects.p18_perceptron_gates.perceptron
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

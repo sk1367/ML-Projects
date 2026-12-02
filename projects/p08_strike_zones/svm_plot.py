@@ -1,5 +1,3 @@
-"""Plotting helpers for 2D classifiers."""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

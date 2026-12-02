@@ -10,6 +10,10 @@ Neural network regression for life expectancy. The data has one row per country 
 | **Data** | life_expectancy.csv |
 | **Changes from the course version** | Grouped split by country; ridge regression and mean baselines. |
 
+## Notes
+
+- A random split can put France 2010 in training and France 2011 in the test set, so the model can score well by recognising France.
+
 ## Run it
 
 From the top folder of the repo:

@@ -10,6 +10,10 @@ Naive Bayes on newsgroup posts, run on an easy topic pair (PC hardware vs hockey
 | **Data** | 20 Newsgroups (downloaded by scikit-learn) |
 | **Changes from the course version** | Easy and hard pairs; linear SVM comparison; telling words ranked by log-probability ratio. |
 
+## Notes
+
+- Headers, footers and quoted replies are removed, so the model cannot cheat by reading the newsgroup name or an email signature.
+
 ## Run it
 
 From the top folder of the repo:

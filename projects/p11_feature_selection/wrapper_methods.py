@@ -1,16 +1,3 @@
-"""Wrapper feature selection (forward, backward, RFE) on the obesity survey data.
-
-Upgrades on the course version:
-- Uses scikit-learn's own SequentialFeatureSelector inside a Pipeline instead of
-  mlxtend, so scaling is refitted inside every CV fold and one dependency goes.
-- Asks a sharper second question. The obesity label is defined from BMI, which is
-  computed from height and weight, so any selector will rediscover those two.
-  Run 2 drops them and asks what lifestyle answers alone can predict.
-
-Data: data/obesity.csv (see data/README.md).
-Run:  python -m projects.p11_feature_selection.wrapper_methods
-"""
-
 from __future__ import annotations
 
 import pandas as pd

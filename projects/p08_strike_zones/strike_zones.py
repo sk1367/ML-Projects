@@ -1,22 +1,3 @@
-"""Learn each batter's called strike zone with an RBF support vector machine.
-
-Question: do umpires call a bigger zone for some batters than others?
-
-Upgrades on the course version:
-- Real 2024 Statcast data via pybaseball, instead of the course's bundled sample.
-- Only called pitches (called strike, ball) are used. The course labels every
-  swing and foul as a strike too, but a swing tells you nothing about where the
-  umpire thinks the zone is.
-- C and gamma are tuned by cross-validation on training pitches only.
-- The learned zones are compared as an area in square feet.
-
-Synthetic pitches are only used when you ask for them (--synthetic), so a demo
-can never be mistaken for real results.
-
-Run: python -m projects.p08_strike_zones.strike_zones            (needs: pip install pybaseball)
-     python -m projects.p08_strike_zones.strike_zones --synthetic
-"""
-
 from __future__ import annotations
 
 import argparse

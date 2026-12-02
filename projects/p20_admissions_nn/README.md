@@ -10,6 +10,11 @@ Neural network regression for graduate admissions, tuned by random search with e
 | **Data** | admissions_data.csv |
 | **Changes from the course version** | Random search instead of a full grid; scaling inside the pipeline; linear regression benchmark. |
 
+## Notes
+
+- Tuning runs inside cross-validation, through scikeras.
+- The table has 500 rows and seven mostly linear predictors, so linear regression is hard to beat.
+
 ## Run it
 
 From the top folder of the repo:

@@ -1,17 +1,3 @@
-"""One pipeline from raw clinical records to a tuned model: bone marrow transplant survival.
-
-Upgrades on the course version:
-- Imputation, encoding, scaling, PCA and the classifier are one object, so the
-  whole chain is cross-validated together and nothing leaks from the test rows.
-- PCA size is searched as a share of variance kept (0.80, 0.90, 0.95, or none)
-  instead of fixed component counts that can exceed the number of columns.
-- The search swaps the classifier itself (logistic regression vs random forest).
-- ROC-AUC is reported for whichever model wins, and a dummy baseline sets the floor.
-
-Data: data/bone-marrow.arff (see data/README.md).
-Run:  python -m projects.p12_ml_pipelines.pipelines
-"""
-
 from __future__ import annotations
 
 import pandas as pd

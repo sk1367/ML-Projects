@@ -1,16 +1,3 @@
-"""US honey production: a linear trend, tested honestly before it is extrapolated.
-
-Upgrades on the course version:
-- The model is first judged on years it has not seen (fit to 1998-2008, test on
-  2009-2012) against a naive "same as last year" forecast.
-- The long-range forecast carries a 95% prediction interval, so the chart shows
-  how uncertain a 2050 number really is.
-- It reports the year the straight line would hit zero, as a reminder that a
-  linear trend cannot run forever.
-
-Run: python -m projects.p03_honey_production.honey
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

@@ -10,6 +10,10 @@ A Goodreads recommender. User-based KNN is compared, on identical folds, with ra
 | **Data** | goodreads_ratings.csv |
 | **Changes from the course version** | Baselines on the same folds; SVD comparison; top-N recommendations. |
 
+## Notes
+
+- A recommender is only worth having if it beats the simple baseline.
+
 ## Run it
 
 From the top folder of the repo:

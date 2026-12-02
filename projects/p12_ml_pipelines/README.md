@@ -10,6 +10,10 @@ One pipeline from raw clinical records to a tuned model for bone marrow transpla
 | **Data** | bone-marrow.arff |
 | **Changes from the course version** | PCA size searched as share of variance kept; survival_time excluded as an after-the-fact column; ROC-AUC against a dummy baseline. |
 
+## Notes
+
+- The PCA options are 0.80, 0.90 or 0.95 of the variance kept, or no PCA. Fixed component counts can exceed the number of columns.
+
 ## Run it
 
 From the top folder of the repo:

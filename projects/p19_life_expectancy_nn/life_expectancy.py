@@ -1,18 +1,3 @@
-"""Neural network regression for life expectancy, with a fix for country leakage.
-
-The data has one row per country per year. A random split puts, say, France
-2010 in training and France 2011 in the test set, so the model can score well
-by recognising France rather than by learning anything general.
-
-Upgrades on the course version:
-- Every model is scored twice: on a random split (the course's method) and on a
-  split where whole countries are held out. The gap between the two is the leak.
-- A ridge regression runs next to the neural network as a simple, strong baseline.
-
-Data: data/life_expectancy.csv (see data/README.md).
-Run:  python -m projects.p19_life_expectancy_nn.life_expectancy
-"""
-
 from __future__ import annotations
 
 import numpy as np

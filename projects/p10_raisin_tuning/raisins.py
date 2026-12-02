@@ -1,15 +1,3 @@
-"""Grid search versus random search on the raisin dataset (Kecimen vs Besni).
-
-Upgrades on the course version:
-- Both searches share the same CV folds, so their scores are comparable.
-- Each search reports how many model fits it needed and how long it took, which
-  is the real argument for random search.
-- A dummy baseline sets the floor.
-
-Data: data/Raisin_Dataset.csv (see data/README.md).
-Run:  python -m projects.p10_raisin_tuning.raisins
-"""
-
 from __future__ import annotations
 
 import time

@@ -1,5 +1,3 @@
-"""Loaders for the public datasets that more than one project uses."""
-
 from __future__ import annotations
 
 import pandas as pd

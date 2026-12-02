@@ -1,19 +1,3 @@
-"""Heart failure mortality: a neural network, a logistic baseline, and a leak removed.
-
-The course model uses `time`, the length of each patient's follow-up. Follow-up
-ends early when a patient dies, so `time` partly records the outcome itself. A
-model that sees it looks excellent but could never be used at diagnosis.
-
-Upgrades on the course version:
-- `time` is excluded by default; the script also runs with it to show the gap.
-- With only 299 patients, one train/test split gives a noisy score, so every
-  model is scored with repeated stratified 5-fold CV (mean ± sd ROC-AUC).
-- Logistic regression is the baseline the network has to beat.
-
-Data: data/heart_failure.csv (see data/README.md).
-Run:  python -m projects.p21_heart_failure_nn.heart_failure
-"""
-
 from __future__ import annotations
 
 import numpy as np

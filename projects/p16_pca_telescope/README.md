@@ -10,6 +10,10 @@ PCA on MAGIC gamma telescope data. The eigen-decomposition is done by hand and c
 | **Data** | telescope_data.csv |
 | **Changes from the course version** | Two scripts merged into one with no intermediate CSVs; full accuracy curve instead of a single comparison. |
 
+## Notes
+
+- The full dataset has 10 raw features.
+
 ## Run it
 
 From the top folder of the repo:

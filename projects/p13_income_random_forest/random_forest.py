@@ -1,17 +1,3 @@
-"""Random forest for income over $50K (UCI Adult), before and after feature engineering.
-
-Upgrades on the course version:
-- One GridSearchCV per stage replaces a hand-written loop. Parallelism sits at
-  the search level only; the course code ran n_jobs=-1 inside n_jobs=-1, which
-  oversubscribes the CPU and runs slower.
-- Encoding is a OneHotEncoder inside the pipeline, so unseen categories in new
-  data cannot break the column layout (pd.get_dummies can).
-- Feature importance uses permutation importance on the test set. Impurity
-  importance favours continuous, many-valued columns and can mislead.
-
-Run: python -m projects.p13_income_random_forest.random_forest
-"""
-
 from __future__ import annotations
 
 import time

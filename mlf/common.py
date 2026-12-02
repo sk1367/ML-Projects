@@ -1,9 +1,3 @@
-"""Small helpers shared by every project: paths, cached downloads, figures and baselines.
-
-Keeping these in one place means each project script only contains the modelling
-work, and every project saves figures and finds its data the same way.
-"""
-
 from __future__ import annotations
 
 import os

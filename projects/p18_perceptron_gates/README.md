@@ -10,6 +10,10 @@ Perceptrons on AND, OR and XOR gates next to a network with one hidden layer of 
 | **Data** | None (truth tables) |
 | **Changes from the course version** | Multi-layer comparison that shows why hidden layers matter. |
 
+## Notes
+
+- No straight line can separate XOR, which is why it needs a hidden layer.
+
 ## Run it
 
 From the top folder of the repo:

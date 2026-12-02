@@ -1,15 +1,3 @@
-"""K-nearest neighbours on the Wisconsin breast cancer data, tuned without touching the test set.
-
-Upgrades on the course version:
-- Malignant is coded as the positive class (scikit-learn ships it as 0), so recall
-  means "share of cancers caught", the number a clinician cares about.
-- One parallel GridSearchCV over k and the weighting scheme replaces a Python loop
-  of 50 separate cross-validations.
-- KNN is compared with a dummy baseline and scaled logistic regression.
-
-Run: python -m projects.p05_cancer_knn.cancer_knn
-"""
-
 from __future__ import annotations
 
 import matplotlib.pyplot as plt

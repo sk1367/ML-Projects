@@ -1,15 +1,3 @@
-"""Naive Bayes on newsgroup posts: how separable are two topics, and which words decide it?
-
-Upgrades on the course version:
-- TF-IDF and Naive Bayes sit in one pipeline, tuned together by cross-validation.
-- Headers, footers and quoted replies are removed so the model cannot cheat by
-  reading the newsgroup name or an email signature.
-- A linear SVM is run on the same features as a point of comparison.
-- The topic pair is a parameter, so a hard pair can be tried next to an easy one.
-
-Run: python -m projects.p07_email_similarity.email_nb
-"""
-
 from __future__ import annotations
 
 import numpy as np

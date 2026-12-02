@@ -10,6 +10,10 @@ Compares grid search and random search on the raisin dataset, for a decision tre
 | **Data** | Raisin_Dataset.csv |
 | **Changes from the course version** | Shared CV folds; fits and seconds measured; dummy baseline; one comparison table. |
 
+## Notes
+
+- The two raisin varieties are Kecimen and Besni.
+
 ## Run it
 
 From the top folder of the repo:
