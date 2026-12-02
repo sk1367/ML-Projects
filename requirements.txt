@@ -1,0 +1,16 @@
+numpy
+pandas
+scipy
+matplotlib
+scikit-learn
+
+# Project 8
+pybaseball
+# Project 17
+scikit-surprise
+# Projects 19 to 22
+tensorflow
+# Project 20
+scikeras
+# Project 22
+flask

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Handwritten Digit Pad (8x8 Downsampler)</title>
+  <style>
+    body { font-family: system-ui, sans-serif; text-align: center; margin-top: 2rem; }
+    canvas { border: 2px solid #1d4e89; margin: 0 6px; cursor: crosshair; }
+    .controls { margin: 1rem 0; }
+    pre { text-align: left; max-width: 780px; margin: 0.5rem auto; background: #f6f8fa; padding: 10px; border-radius: 6px; overflow-x: auto; }
+  </style>
+</head>
+<body>
+  <h2>Draw four digits (0 to 9)</h2>
+  <div>
+    <canvas id="canvas0" width="80" height="80"></canvas>
+    <canvas id="canvas1" width="80" height="80"></canvas>
+    <canvas id="canvas2" width="80" height="80"></canvas>
+    <canvas id="canvas3" width="80" height="80"></canvas>
+  </div>
+  <div class="controls">
+    <button id="clearBtn" type="button">Clear Area</button>
+    <label>Line width:
+      <select id="selWidth">
+        <option value="10">10</option>
+        <option value="12">12</option>
+        <option value="14" selected>14</option>
+        <option value="18">18</option>
+      </select>
+    </label>
+    <label>Color:
+      <select id="selColor">
+        <option value="#141c3a">Black</option>
+        <option value="#4b35ef" selected>Royal Blue</option>
+        <option value="#fa4359">Red</option>
+      </select>
+    </label>
+    <button id="exportBtn" type="button">Get NumPy Array</button>
+  </div>
+  <pre id="outputArray">Click "Get NumPy Array" after drawing...</pre>
+  <script src="pad.js"></script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/
+data/*
+!data/README.md
+projects/p22_galaxy_cnn/static/
