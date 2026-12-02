@@ -1,6 +1,6 @@
 # Machine Learning Projects
 
-22 machine learning projects based on Codecademy's course projects, from Python classes to convolutional neural networks. Each project has its own folder with a short explanation and the code.
+22 machine learning projects based on/from Codecademy's course projects, from Python classes to convolutional neural networks. Each project has its own folder with a short explanation and the code.
 
 ## Projects
 
